@@ -32,13 +32,13 @@ export function Preview({ previewAsset, outputType }: PreviewProps) {
         ) : outputType === 'image' ? (
           <img
             className={styles.previewImage}
-            src={previewAsset.src || ''}
+            src={previewAsset.src || undefined}
             alt={previewAsset.label}
           />
         ) : (
           <video
             className={styles.previewImage}
-            src={previewAsset.src || ''}
+            src={previewAsset.src || undefined}
             autoPlay
             loop
             muted
