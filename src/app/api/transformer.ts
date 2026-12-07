@@ -153,6 +153,7 @@ function createFillCallback(
       const coverBlocks = engine.block.findByName('PodcastCover');
       for (const block of coverBlocks) {
         const fill = engine.block.getFill(block);
+        if (fill == null) continue;
         engine.block.setString(
           fill,
           'fill/image/imageFileURI',
