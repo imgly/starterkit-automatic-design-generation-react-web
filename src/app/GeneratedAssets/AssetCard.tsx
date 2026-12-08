@@ -30,13 +30,13 @@ export function AssetCard({ asset, onDownload, onEdit }: AssetCardProps) {
           {asset.type === 'image' ? (
             <img
               className={styles.assetPreview}
-              src={asset.src || ''}
+              src={asset.src || undefined}
               alt={asset.label}
             />
           ) : (
             <video
               className={styles.assetPreview}
-              src={asset.src || ''}
+              src={asset.src || undefined}
               autoPlay
               loop
               muted
